@@ -1,1 +1,36 @@
+#if "input" == option bla --> option
+#
+#(--> exercise cyclone for attacks/hp)
+#(WHILE user chooses option x again -> could be in a loop)
+#hp reaches 0 "GAME OVER" --> end of forrest
+#option 1 and hp>50: outcome
+#add explanation to text adventure intro "keep it simpel like "left, right, pick, push 
+hp=50
+print ('Waking up in a forest, you have no idea where you are.')
+print ('''You are starting to feel very hungry as you spot some berries.
+Which ones would you like to eat?''')
+
+answer = int(input(' 1) The black ones or 2) the red ones?'))
+if answer==1:
+  hp-=10
+  print ('Oh no, your tummy rumbles and you have to run to the next bush. Oof!')
+else:
+  hp+=10
+  print ('Mhh, delicious. Not sure what it is, but you take some more of the red berries and continue to walk.')
+print (hp)
+print('Phew, you are feeling better now.')
+
+answer = input('In front of you there is a fork. What do you do?')
+tries = 0
+while answer!='pick' and answer!='walk' and answer!='ignore' and tries<2:
+  answer=input('You sure about that?')
+  tries=tries+1
+if answer=='pick':
+  print ('You pick up the fork and put it in your pocket.')
+elif (answer=='walk') + (answer== 'ignore'):
+  print ('You make your way past the fork in the ground. It shimmers in the sunlight behind you.')
+else:
+  print ('You turn around.')
+
+  #fight occures, users with fork +advantage --> hasFork = True/False
 
